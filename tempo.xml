@@ -1,15 +1,9 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <rss version="2.0">
   <channel>
-    <title>EDF Tempo Alert</title>
+    <item><title>EDF TEMPO - 2026-12-30 - ROUGE</title><description>Demain 2026-12-30 : jour Tempo ROUGE. Source : calendrier-tempo.fr</description><guid isPermaLink="false">tempo-2026-12-30</guid><pubDate>Tue, 29 Dec 2026 20:14:07 GMT</pubDate></item><title>EDF Tempo Alert</title>
     <link>https://particulier.edf.fr/</link>
     <description>Notifications automatiques des jours Tempo blancs et rouges</description>
     <language>fr-FR</language>
-    <item>
-      <title>TEST - Flux RSS EDF Tempo</title>
-      <description>Message de test technique. Aucune couleur Tempo annoncee.</description>
-      <guid isPermaLink="false">tempo-test-001</guid>
-      <pubDate>Tue, 29 Dec 2026 18:00:00 GMT</pubDate>
-    </item>
-  </channel>
+    </channel>
 </rss>
